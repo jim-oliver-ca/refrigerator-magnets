@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Refrigerator Magnets</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="canvas">
+
+    <!-- Refrigerator line art -->
+    <svg id="fridge-art" viewBox="0 0 180 380" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <!-- Fridge body -->
+      <rect x="8" y="8" width="164" height="358" rx="12" ry="12" fill="none" stroke="#999" stroke-width="4"/>
+      <!-- Freezer compartment divider -->
+      <line x1="8" y1="96" x2="172" y2="96" stroke="#999" stroke-width="3"/>
+      <!-- Freezer door seam -->
+      <rect x="12" y="12" width="156" height="80" rx="8" ry="8" fill="none" stroke="#bbb" stroke-width="1.5" stroke-dasharray="4,3"/>
+      <!-- Fridge door seam -->
+      <rect x="12" y="100" width="156" height="260" rx="8" ry="8" fill="none" stroke="#bbb" stroke-width="1.5" stroke-dasharray="4,3"/>
+      <!-- Freezer handle -->
+      <rect x="130" y="36" width="10" height="36" rx="5" fill="none" stroke="#999" stroke-width="3"/>
+      <!-- Fridge handle -->
+      <rect x="130" y="120" width="10" height="60" rx="5" fill="none" stroke="#999" stroke-width="3"/>
+      <!-- Hinge top -->
+      <rect x="22" y="14" width="8" height="14" rx="2" fill="#bbb"/>
+      <!-- Hinge bottom of freezer -->
+      <rect x="22" y="88" width="8" height="14" rx="2" fill="#bbb"/>
+      <!-- Dispenser / detail -->
+      <rect x="32" y="220" width="60" height="40" rx="4" fill="none" stroke="#ccc" stroke-width="2"/>
+      <line x1="32" y1="240" x2="92" y2="240" stroke="#ccc" stroke-width="1.5"/>
+      <!-- Feet -->
+      <rect x="24" y="360" width="20" height="10" rx="3" fill="#bbb"/>
+      <rect x="136" y="360" width="20" height="10" rx="3" fill="#bbb"/>
+    </svg>
+
+  </div>
+
+  <!-- Legend -->
+  <div id="legend">
+    <div class="legend-label">Parts of speech:</div>
+    <span class="legend-item article">article</span>
+    <span class="legend-item noun">noun</span>
+    <span class="legend-item verb">verb</span>
+    <span class="legend-item adjective">adjective</span>
+    <span class="legend-item adverb">adverb</span>
+    <span class="legend-item preposition">preposition</span>
+    <span class="legend-item conjunction">conjunction</span>
+  </div>
+
+  <button id="scatter-btn" title="Scatter all magnets randomly">Scatter</button>
+
+  <script src="app.js"></script>
+</body>
+</html>
